@@ -10,7 +10,7 @@ Claude Code, Codex, Gemini CLI, Kimi und Hermes nebeneinander, einer steuert die
 
 [![Latest release](https://img.shields.io/github/v/release/OpenCognitOS/opencognit-releases?color=d8b46a&label=release)](https://github.com/OpenCognitOS/opencognit-releases/releases/latest)
 [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopencognit.com%2Fstats.json&query=%24.downloads&label=downloads&color=d8b46a)](https://github.com/OpenCognitOS/opencognit-releases/releases)
-[![Stars](https://img.shields.io/github/stars/Panto92/Opencognit?color=d8b46a)](https://github.com/Panto92/Opencognit/stargazers)
+[![Stars](https://img.shields.io/github/stars/OpenCognit/OpenCognit?color=d8b46a)](https://github.com/OpenCognit/OpenCognit/stargazers)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/xASbhwdaS)
 [![Website](https://img.shields.io/badge/website-opencognit.com-d8b46a)](https://opencognit.com)
 
@@ -18,7 +18,7 @@ Claude Code, Codex, Gemini CLI, Kimi und Hermes nebeneinander, einer steuert die
 
 **macOS** (Apple Silicon, Beta) — im Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
 
-⭐ **Gefällt es dir? [Gib OpenCognit einen Stern auf GitHub](https://github.com/Panto92/Opencognit)** — so finden es andere leichter.
+⭐ **Gefällt es dir? [Gib OpenCognit einen Stern auf GitHub](https://github.com/OpenCognit/OpenCognit)** — so finden es andere leichter.
 
 
 </div>

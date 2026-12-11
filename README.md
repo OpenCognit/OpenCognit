@@ -47,7 +47,7 @@ Every coding CLI brings its own instructions, tools and approvals. OpenCognit pu
 
 ![Neurons](docs/img/neurons.webp)
 
-Neurons: every agent is a ring at the folder it works in. Pulses run along the branches in the agent's colour when it reads or changes a file.
+Neurons: your code as a map, files grouped by their imports. Agents show up where they work, reads and edits run as pulses, and a change ripples to the files that depend on it. Two agents on the same file? You see it before it becomes a merge conflict.
 
 ![The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.](docs/img/orchestrator.jpg)
 

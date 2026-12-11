@@ -6,7 +6,7 @@
 
 **The ADE for your coding agents.**
 
-Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side, let one of them orchestrate the others, and have every result checked before it reaches your project. Locally, with the subscriptions you already have.
+Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side. Let one of them orchestrate the others, and have every result checked before it reaches your project. Locally, with the subscriptions you already have.
 
 [![Latest release](https://img.shields.io/github/v/release/OpenCognitOS/opencognit-releases?color=d8b46a&label=release)](https://github.com/OpenCognitOS/opencognit-releases/releases/latest)
 [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopencognit.com%2Fstats.json&query=%24.downloads&label=downloads&color=d8b46a)](https://github.com/OpenCognitOS/opencognit-releases/releases)
@@ -91,8 +91,8 @@ OpenCognit runs on your machine and uses the subscriptions you already have with
 
 ## Price
 
-- **Free:** up to 4 sessions at the same time.
-- **Full version:** 69 € once, including 12 months of updates. The licence is checked offline.
+- **Free:** up to 4 agents at the same time and 2 projects.
+- **Pro:** 129 € once, with all future updates. No subscription; the licence is checked offline.
 
 ## Install
 

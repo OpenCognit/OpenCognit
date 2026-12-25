@@ -31,6 +31,7 @@ Claude Code, Codex, Gemini, Kimi und weitere in echten Terminals, nebeneinander.
 
 - **Viele Agenten an einem Ort.** Echte Terminal-Sessions je CLI, in Fokus- oder Rasteransicht. Mehrere Logins je CLI (Arbeit und privat) bleiben getrennt.
 - **Ein Orchestrator, der Arbeit verteilt.** Ein Agent startet andere, gibt jedem einen nummerierten Auftrag mit eigenem Dateibereich und erfährt, wenn sie berichten. Agenten können nicht außerhalb ihres Bereichs schreiben, und zwei offene Aufträge dürfen sich nicht überschneiden.
+- **Ein Board, das von allein arbeitet.** Der Autopilot erledigt die Karten, die du auswählst, auch nachts, in den Grenzen, die du setzt. Nur was deine Tests besteht, kommt ins Projekt, und nichts wird committet.
 - **Guardrails, bevor etwas läuft.** Jeder Shell-Befehl eines Agenten wird gegen deine Regeln geprüft: sperren, nachfragen oder warnen. Vor Commits wird nach Schlüsseln gesucht.
 - **Sehen, was passiert.** Ein Live-Graph zeigt, welcher Agent welche Datei liest oder ändert, und warnt, wenn zwei an derselben Stelle arbeiten.
 - **Arbeit, die bleibt.** Sessions überleben den Neustart, Checkpoints führen zurück, geplante Aufträge und Nachtaufträge laufen im eigenen Arbeitsbaum und hinterlassen einen Bericht.
@@ -53,37 +54,37 @@ Neuronen: Jeder Agent ist ein Ring an dem Ordner, in dem er arbeitet. Impulse la
 
 Der Orchestrator verteilt Aufträge und meldet, was fertig ist, was scheiterte und was du entscheiden musst.
 
-![Leitstand](docs/img/control-room.jpg)
+![Aufgaben-Board mit Autopilot](docs/img/tasks.jpg)
 
-Leitstand: was dich gerade braucht, laufende Aufträge, Ergebnisse und Konflikte auf einen Blick.
-
-![Terminal](docs/img/terminal.jpg)
-
-Terminal: deine eigene Shell unter den Agenten, im selben Projekt.
+Aufgaben-Board: Der Autopilot erledigt die Karten, die du auswählst, jede in einer eigenen Kopie des Projekts, und prüft sie mit deinen Tests. Fertiges nimmst du ab.
 
 ![Guardrails](docs/img/guardrails.jpg)
 
-Guardrails: ein Push wartet auf deine Freigabe — oder wird im autonomen Modus sofort entschieden.
+Guardrails: Ein Push wartet auf deine Freigabe oder wird im autonomen Modus sofort entschieden.
 
-![Verbrauch](docs/img/usage.jpg)
+![Architektur](docs/img/architecture.jpg)
 
-Verbrauch: Tokens aller CLIs aus ihren lokalen Protokollen, mit API-Gegenwert.
+Architektur: deine Module als Karte, aus den echten Importen gelesen, mit den Agenten dort, wo sie arbeiten.
+
+![Globus](docs/img/globe.jpg)
+
+Globus: der Code deines Projekts als Kugel zum Drehen. Ein tieferer Graph aus Funktionen und Aufrufen kommt vom quelloffenen [Graphify](https://github.com/Graphify-Labs/graphify), lokal gebaut.
+
+![Leitstand](docs/img/control-room.jpg)
+
+Leitstand: was dich gerade braucht, laufende Arbeit, Ergebnisse und Konflikte auf einen Blick.
 
 ![Vorschau](docs/img/preview.jpg)
 
-Live-Vorschau: das Ergebnis direkt neben den Agenten.
+Live-Vorschau: das Ergebnis direkt neben deinen Agenten.
 
-![Atlas](docs/img/atlas.jpg)
+![Verbrauch](docs/img/usage.jpg)
 
-Atlas: das Projekt als Hirnkarte, ein Lappen je Bereich. Du siehst, welcher Agent wo arbeitet und welche Bereiche sich heute geändert haben.
+Verbrauch: Tokens aller CLIs aus ihren lokalen Protokollen, mit dem API-Gegenwert.
 
-![Code-Graph](docs/img/code-graph.jpg)
+![Einrichtung](docs/img/setup.jpg)
 
-Code-Graph: Funktionen, Aufrufe und Importe als Karte, lokal berechnet mit dem quelloffenen [Graphify](https://github.com/Graphify-Labs/graphify). Agenten fragen ihn, was von einer Funktion abhängt, bevor sie sie ändern, und jede Änderung zeigt, wer sie noch benutzt.
-
-![Stile](docs/img/styles.jpg)
-
-Drei Stile: OpenCognit, Graphit und Hell.
+Einrichtung: Agenten mit einem Klick installieren und anmelden, dazu fünf Stile zur Wahl.
 
 ## Datenschutz
 

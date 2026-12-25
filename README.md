@@ -31,6 +31,7 @@ Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side. L
 
 - **Many agents, one place.** Real PTY sessions for each CLI, in a focus view or a grid. Several logins per CLI (work and private) stay separate.
 - **An orchestrator that hands out work.** One agent starts others, gives each a numbered task and its own set of files, and is told when they report back. Agents cannot write outside their files, and two open tasks cannot overlap.
+- **A task board that works on its own.** The autopilot does the cards you choose, at night too, within the limits you set. Only what passes your tests comes into the project, and nothing is committed.
 - **Guardrails before anything runs.** Every shell command an agent wants to run is checked against your rules: block, ask you, or warn. Commits are scanned for secrets first.
 - **See what is happening.** A live graph shows which agent reads or changes which file and warns when two work in the same place.
 - **Work that survives.** Sessions resume after a restart, checkpoints let you jump back, scheduled and overnight tasks run in their own worktree and leave a report.
@@ -53,37 +54,37 @@ Neurons: your code as a map, files grouped by their imports. Agents show up wher
 
 The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.
 
-![Control room](docs/img/control-room.jpg)
+![Task board with autopilot](docs/img/tasks.jpg)
 
-Control room: what needs you right now, running tasks, results and conflicts at a glance.
-
-![Terminal](docs/img/terminal.jpg)
-
-Terminal: your own shell below the agents, in the same project.
+Task board: the autopilot does the cards you choose, each in its own copy of the project, and checks them with your tests. You accept what is finished.
 
 ![Guardrails](docs/img/guardrails.jpg)
 
-Guardrails: a push waits for your approval — or is decided right away in autonomous mode.
+Guardrails: a push waits for your approval, or is decided right away in autonomous mode.
 
-![Usage](docs/img/usage.jpg)
+![Architecture](docs/img/architecture.jpg)
 
-Usage: tokens of every CLI from their local logs, with the API value.
+Architecture: your modules as a map, read from the real imports, with the agents where they work.
+
+![Globe](docs/img/globe.jpg)
+
+Globe: the code of your project as a globe you can turn. A deeper graph of functions and calls comes from the open-source [Graphify](https://github.com/Graphify-Labs/graphify), built locally.
+
+![Control room](docs/img/control-room.jpg)
+
+Control room: what needs you right now, running work, results and conflicts at a glance.
 
 ![Preview](docs/img/preview.jpg)
 
 Live preview: the result right next to your agents.
 
-![Atlas](docs/img/atlas.jpg)
+![Usage](docs/img/usage.jpg)
 
-Atlas: the project as a brain map, one lobe per area. You see which agent works where and which areas changed today.
+Usage: tokens of every CLI from their local logs, with the API value.
 
-![Code graph](docs/img/code-graph.jpg)
+![Setup](docs/img/setup.jpg)
 
-Code graph: functions, calls and imports as a map, built locally with the open-source [Graphify](https://github.com/Graphify-Labs/graphify). Agents ask it what depends on a function before they change it, and every change shows who still uses it.
-
-![Styles](docs/img/styles.jpg)
-
-Three looks: OpenCognit, Graphit and Light.
+Setup: install agents and sign in with a click, and pick one of five styles.
 
 ## Privacy
 

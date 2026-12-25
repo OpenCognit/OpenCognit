@@ -92,7 +92,7 @@ OpenCognit läuft auf deinem Rechner und nutzt die Abos, die du bei den Anbieter
 ## Preis
 
 - **Kostenlos:** bis zu 4 Agenten gleichzeitig und 2 Projekte.
-- **Pro:** 129 € einmalig, mit allen künftigen Updates. Kein Abo; die Lizenz wird offline geprüft.
+- **Pro:** 49 € einmalig, mit allen künftigen Updates. Kein Abo; die Lizenz wird offline geprüft.
 
 ## Installieren
 

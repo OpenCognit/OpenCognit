@@ -92,7 +92,7 @@ OpenCognit runs on your machine and uses the subscriptions you already have with
 ## Price
 
 - **Free:** up to 4 agents at the same time and 2 projects.
-- **Pro:** 129 € once, with all future updates. No subscription; the licence is checked offline.
+- **Pro:** 49 € once, with all future updates. No subscription; the licence is checked offline.
 
 ## Install
 

@@ -11,7 +11,7 @@ Claude Code, Codex, Gemini, Kimi und weitere in echten Terminals, nebeneinander.
 [![Latest release](https://img.shields.io/github/v/release/OpenCognitOS/opencognit-releases?color=d8b46a&label=release)](https://github.com/OpenCognitOS/opencognit-releases/releases/latest)
 [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopencognit.com%2Fstats.json&query=%24.downloads&label=downloads&color=d8b46a)](https://github.com/OpenCognitOS/opencognit-releases/releases)
 [![Stars](https://img.shields.io/github/stars/OpenCognit/OpenCognit?color=d8b46a)](https://github.com/OpenCognit/OpenCognit/stargazers)
-[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/xASbhwdaS)
+[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/tETGphzjwF)
 [![Website](https://img.shields.io/badge/website-opencognit.com-d8b46a)](https://opencognit.com)
 
 **[⬇ Für Linux herunterladen](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-x86_64.AppImage)** · **[⬇ Für Windows herunterladen](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-windows-setup.exe)** · [.deb](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-amd64.deb) · [Alle Releases](https://github.com/OpenCognitOS/opencognit-releases/releases) · [English](README.md)
@@ -110,7 +110,7 @@ Du brauchst mindestens eine der unterstützten CLIs, installiert und angemeldet.
 ## Fragen und Probleme
 
 - **Etwas kaputt?** [Fehler melden](../../issues/new/choose).
-- **Idee oder Frage?** Dafür gibt es die [Discussions](../../discussions) und den [Discord](https://discord.gg/xASbhwdaS).
+- **Idee oder Frage?** Dafür gibt es die [Discussions](../../discussions) und den [Discord](https://discord.gg/tETGphzjwF).
 
 ## Lizenz
 

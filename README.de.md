@@ -16,7 +16,7 @@ Claude Code, Codex, Gemini, Kimi und weitere in echten Terminals, nebeneinander.
 
 **[⬇ Für Linux herunterladen](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-x86_64.AppImage)** · **[⬇ Für Windows herunterladen](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-windows-setup.exe)** · [.deb](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-amd64.deb) · [Alle Releases](https://github.com/OpenCognitOS/opencognit-releases/releases) · [English](README.md)
 
-**macOS** (Apple Silicon, Beta) — im Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
+**macOS** (Apple Silicon, Beta) — im Terminal: `curl -fsSL https://opencognit.com/mac.sh | sh`
 
 ⭐ **Gefällt es dir? [Gib OpenCognit einen Stern auf GitHub](https://github.com/OpenCognit/OpenCognit)** — so finden es andere leichter.
 
@@ -30,10 +30,12 @@ Claude Code, Codex, Gemini, Kimi und weitere in echten Terminals, nebeneinander.
 ## Was die App kann
 
 - **Viele Agenten an einem Ort.** Echte Terminal-Sessions je CLI, in Fokus- oder Rasteransicht. Mehrere Logins je CLI (Arbeit und privat) bleiben getrennt.
+- **Gespräche, die du lenken kannst.** Ändere eine frühere Nachricht und mach von dort weiter, reih die nächste schon ein, während der Agent arbeitet, und sieh alles, was er gelesen, geändert und ausgeführt hat.
 - **Ein Orchestrator, der Arbeit verteilt.** Ein Agent startet andere, gibt jedem einen nummerierten Auftrag mit eigenem Dateibereich und erfährt, wenn sie berichten. Agenten können nicht außerhalb ihres Bereichs schreiben, und zwei offene Aufträge dürfen sich nicht überschneiden.
 - **Ein Board, das von allein arbeitet.** Der Autopilot erledigt die Karten, die du auswählst, auch nachts, in den Grenzen, die du setzt. Nur was deine Tests besteht, kommt ins Projekt, und nichts wird committet.
 - **Guardrails, bevor etwas läuft.** Jeder Shell-Befehl eines Agenten wird gegen deine Regeln geprüft: sperren, nachfragen oder warnen. Vor Commits wird nach Schlüsseln gesucht.
 - **Sehen, was passiert.** Ein Live-Graph zeigt, welcher Agent welche Datei liest oder ändert, und warnt, wenn zwei an derselben Stelle arbeiten.
+- **Agenten, die dazulernen.** Kostet etwas einen Agenten mehrere Anläufe, schlägt er eine Lektion vor. Nimm sie an, und jeder neue Agent kennt sie von Anfang an, egal mit welcher CLI.
 - **Arbeit, die bleibt.** Sessions überleben den Neustart, Checkpoints führen zurück, geplante Aufträge und Nachtaufträge laufen im eigenen Arbeitsbaum und hinterlassen einen Bericht.
 - **Dein Verbrauch, zusammengezählt.** Tokens aller CLIs aus ihren lokalen Protokollen, je Tag, Modell und Projekt.
 
@@ -46,6 +48,10 @@ Jede Coding-CLI bringt eigene Anweisungen, Werkzeuge und Freigaben mit. OpenCogn
 
 ## Ein Blick hinein
 
+![Gespräch](docs/img/chat.jpg)
+
+Ein Gespräch: rechts, was der Agent geändert, ausgeführt und geöffnet hat, was du freigegeben hast und was eine Regel abgelehnt hat. Die nächste Nachricht wartet, bis er fertig ist.
+
 ![Neuronen](docs/img/neurons.webp)
 
 Neuronen: Jeder Agent ist ein Ring an dem Ordner, in dem er arbeitet. Impulse laufen in seiner Farbe über die Äste, wenn er eine Datei liest oder ändert.
@@ -57,6 +63,10 @@ Der Orchestrator verteilt Aufträge und meldet, was fertig ist, was scheiterte u
 ![Aufgaben-Board mit Autopilot](docs/img/tasks.jpg)
 
 Aufgaben-Board: Der Autopilot erledigt die Karten, die du auswählst, jede in einer eigenen Kopie des Projekts, und prüft sie mit deinen Tests. Fertiges nimmst du ab.
+
+![Live-Board](docs/img/live-board.jpg)
+
+Dasselbe Board live: wer woran arbeitet, wer frei ist und wer auf dich wartet.
 
 ![Guardrails](docs/img/guardrails.jpg)
 
@@ -93,7 +103,7 @@ OpenCognit läuft auf deinem Rechner und nutzt die Abos, die du bei den Anbieter
 ## Preis
 
 - **Kostenlos:** bis zu 4 Agenten gleichzeitig und 2 Projekte.
-- **Pro:** 49 € einmalig, mit allen künftigen Updates. Kein Abo; die Lizenz wird offline geprüft.
+- **Pro:** 49 € einmalig, ohne Grenzen, mit zwölf Monaten Updates. Kein Abo: Deine Version läuft für immer weiter, zwölf weitere Monate kosten 29 €, wenn du sie möchtest. Die Lizenz wird offline geprüft.
 
 ## Installieren
 
@@ -103,9 +113,9 @@ Lade den Installer für dein System aus dem [neuesten Release](https://github.co
 |---|---|
 | Linux | `OpenCognit-linux-x86_64.AppImage` oder `OpenCognit-linux-amd64.deb` |
 | Windows | `OpenCognit-windows-setup.exe` |
-| macOS (Apple Silicon, Beta) | im Terminal: `curl -fsSL https://opencognit.com/install.sh \| sh` |
+| macOS (Apple Silicon, Beta) | im Terminal: `curl -fsSL https://opencognit.com/mac.sh \| sh` |
 
-Du brauchst mindestens eine der unterstützten CLIs, installiert und angemeldet. Der Einrichtungs-Assistent findet sie beim ersten Start.
+Du brauchst mindestens eine der unterstützten CLIs. Die Einrichtung findet vorhandene und installiert andere mit einem Klick. Windows warnt eventuell vor einem unbekannten Herausgeber, weil der Installer noch kein gekauftes Zertifikat hat: „Weitere Informationen“, dann „Trotzdem ausführen“.
 
 ## Fragen und Probleme
 

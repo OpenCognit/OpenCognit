@@ -6,7 +6,7 @@
 
 **The ADE for your coding agents.**
 
-Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side. Let one of them orchestrate the others, and have every result checked before it reaches your project. Locally, with the subscriptions you already have.
+Run Claude Code, Codex, Gemini, Kimi and more side by side, as conversations or in real terminals. Let one of them orchestrate the others, and have every result checked before it reaches your project. Locally, with the subscriptions you already have.
 
 [![Latest release](https://img.shields.io/github/v/release/OpenCognitOS/opencognit-releases?color=d8b46a&label=release)](https://github.com/OpenCognitOS/opencognit-releases/releases/latest)
 [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopencognit.com%2Fstats.json&query=%24.downloads&label=downloads&color=d8b46a)](https://github.com/OpenCognitOS/opencognit-releases/releases)
@@ -16,7 +16,7 @@ Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side. L
 
 **[⬇ Download for Linux](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-x86_64.AppImage)** · **[⬇ Download for Windows](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-windows-setup.exe)** · [.deb](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-amd64.deb) · [All releases](https://github.com/OpenCognitOS/opencognit-releases/releases) · [Deutsch](README.de.md)
 
-**macOS** (Apple Silicon, beta) — in Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
+**macOS** (Apple Silicon, beta) — in Terminal: `curl -fsSL https://opencognit.com/mac.sh | sh`
 
 ⭐ **Like it? [Star OpenCognit on GitHub](https://github.com/OpenCognit/OpenCognit)** — it helps others find it.
 
@@ -30,10 +30,12 @@ Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side. L
 ## What it does
 
 - **Many agents, one place.** Real PTY sessions for each CLI, in a focus view or a grid. Several logins per CLI (work and private) stay separate.
+- **Conversations you can steer.** Change an earlier message and go on from there, queue the next one while the agent works, and see everything it has read, changed and run.
 - **An orchestrator that hands out work.** One agent starts others, gives each a numbered task and its own set of files, and is told when they report back. Agents cannot write outside their files, and two open tasks cannot overlap.
 - **A task board that works on its own.** The autopilot does the cards you choose, at night too, within the limits you set. Only what passes your tests comes into the project, and nothing is committed.
 - **Guardrails before anything runs.** Every shell command an agent wants to run is checked against your rules: block, ask you, or warn. Commits are scanned for secrets first.
 - **See what is happening.** A live graph shows which agent reads or changes which file and warns when two work in the same place.
+- **Agents that learn.** When something costs an agent several tries, it proposes a lesson. Accept it, and every new agent knows it from the start, whatever the CLI.
 - **Work that survives.** Sessions resume after a restart, checkpoints let you jump back, scheduled and overnight tasks run in their own worktree and leave a report.
 - **Your usage, added up.** Tokens of all CLIs from their local logs, per day, model and project.
 
@@ -46,6 +48,10 @@ Every coding CLI brings its own instructions, tools and approvals. OpenCognit pu
 
 ## A look inside
 
+![Conversation](docs/img/chat.jpg)
+
+A conversation: on the right what the agent has changed, run and opened, what you approved and what a rule refused. The next message waits until it is done.
+
 ![Neurons](docs/img/neurons.webp)
 
 Neurons: your code as a map, files grouped by their imports. Agents show up where they work, reads and edits run as pulses, and a change ripples to the files that depend on it. Two agents on the same file? You see it before it becomes a merge conflict.
@@ -57,6 +63,10 @@ The orchestrator hands out tasks and reports back what is done, what failed and 
 ![Task board with autopilot](docs/img/tasks.jpg)
 
 Task board: the autopilot does the cards you choose, each in its own copy of the project, and checks them with your tests. You accept what is finished.
+
+![Live board](docs/img/live-board.jpg)
+
+The same board live: who works on what, who is free and who waits for you.
 
 ![Guardrails](docs/img/guardrails.jpg)
 
@@ -93,7 +103,7 @@ OpenCognit runs on your machine and uses the subscriptions you already have with
 ## Price
 
 - **Free:** up to 4 agents at the same time and 2 projects.
-- **Pro:** 49 € once, with all future updates. No subscription; the licence is checked offline.
+- **Pro:** €49 / $49 once, no limits, with twelve months of updates. No subscription: your version keeps working for good, and another twelve months cost $29 if you want them. The licence is checked offline.
 
 ## Install
 
@@ -103,9 +113,9 @@ Download the installer for your system from the [latest release](https://github.
 |---|---|
 | Linux | `OpenCognit-linux-x86_64.AppImage` or `OpenCognit-linux-amd64.deb` |
 | Windows | `OpenCognit-windows-setup.exe` |
-| macOS (Apple Silicon, beta) | in Terminal: `curl -fsSL https://opencognit.com/install.sh \| sh` |
+| macOS (Apple Silicon, beta) | in Terminal: `curl -fsSL https://opencognit.com/mac.sh \| sh` |
 
-You need at least one of the supported CLIs installed and logged in. The setup assistant finds them on first start.
+You need at least one of the supported CLIs. The setup finds the ones you have and installs others with a click. Windows may warn about an unknown publisher, because the installer does not carry a purchased certificate yet: “More info”, then “Run anyway”.
 
 ## Questions and problems
 

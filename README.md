@@ -30,7 +30,8 @@ Run Claude Code, Codex, Gemini, Kimi and more side by side, as conversations or 
 ## What it does
 
 - **Many agents, one place.** Real PTY sessions for each CLI, in a focus view or a grid. Several logins per CLI (work and private) stay separate.
-- **Conversations you can steer.** Change an earlier message and go on from there, queue the next one while the agent works, and see everything it has read, changed and run.
+- **Proof instead of claims.** Below an answer you read what the tests and commands really showed, and what is still open. It comes from their output, not from what the agent says.
+- **Conversations you can steer.** Change an earlier message and go on from there, queue the next one while the agent works, and see everything it has read, changed and run. Commands, links, files and the sign-in of a CLI work right in the chat.
 - **An orchestrator that hands out work.** One agent starts others, gives each a numbered task and its own set of files, and is told when they report back. Agents cannot write outside their files, and two open tasks cannot overlap.
 - **A task board that works on its own.** The autopilot does the cards you choose, at night too, within the limits you set. Only what passes your tests comes into the project, and nothing is committed.
 - **Guardrails before anything runs.** Every shell command an agent wants to run is checked against your rules: block, ask you, or warn. Commits are scanned for secrets first.
@@ -48,53 +49,38 @@ Every coding CLI brings its own instructions, tools and approvals. OpenCognit pu
 
 ## A look inside
 
-![Conversation](docs/img/chat.jpg)
+![A conversation](docs/img/chat.jpg)
 
-A conversation: on the right what the agent has changed, run and opened, what you approved and what a rule refused. The next message waits until it is done.
-
-![Neurons](docs/img/neurons.webp)
-
-Neurons: your code as a map, files grouped by their imports. Agents show up where they work, reads and edits run as pulses, and a change ripples to the files that depend on it. Two agents on the same file? You see it before it becomes a merge conflict.
-
-![The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.](docs/img/orchestrator.jpg)
-
-The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.
-
-![Task board with autopilot](docs/img/tasks.jpg)
-
-Task board: the autopilot does the cards you choose, each in its own copy of the project, and checks them with your tests. You accept what is finished.
-
-![Live board](docs/img/live-board.jpg)
-
-The same board live: who works on what, who is free and who waits for you.
+A conversation: what is proven stands below the answer, with the files that changed.
 
 ![Guardrails](docs/img/guardrails.jpg)
 
 Guardrails: a push waits for your approval, or is decided right away in autonomous mode.
 
-![Architecture](docs/img/architecture.jpg)
+![The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision](docs/img/orchestrator.jpg)
 
-Architecture: your modules as a map, read from the real imports, with the agents where they work.
+The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.
 
-![Globe](docs/img/globe.jpg)
+![The task board, live](docs/img/live-board.jpg)
 
-Globe: the code of your project as a globe you can turn. A deeper graph of functions and calls comes from the open-source [Graphify](https://github.com/Graphify-Labs/graphify), built locally.
+The task board, live: the autopilot does the cards you choose, each in its own copy of the project, and checks them with your tests. You accept what is finished.
 
-![Control room](docs/img/control-room.jpg)
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/img/start.jpg" alt="Start" /><br /><b>Start</b><br />Open a project and put your team together, or describe a goal and leave the team to the orchestrator.</td>
+    <td width="50%" valign="top"><img src="docs/img/preview.jpg" alt="Live preview" /><br /><b>Live preview</b><br />The result right next to your agents.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/img/architecture.jpg" alt="Architecture" /><br /><b>Architecture</b><br />Your modules as a map, read from the real imports, with the agents where they work.</td>
+    <td width="50%" valign="top"><img src="docs/img/neurons.jpg" alt="Neurons" /><br /><b>Neurons</b><br />Your code as a map. Reads and edits run as pulses, and you see two agents on the same file before it becomes a conflict.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/img/usage.jpg" alt="Usage" /><br /><b>Usage</b><br />Tokens of every CLI from their local logs, with the API value.</td>
+    <td width="50%" valign="top"><img src="docs/img/editor.jpg" alt="Editor" /><br /><b>Editor</b><br />Your files, the changes of the agents and Git, without leaving the window.</td>
+  </tr>
+</table>
 
-Control room: what needs you right now, running work, results and conflicts at a glance.
-
-![Preview](docs/img/preview.jpg)
-
-Live preview: the result right next to your agents.
-
-![Usage](docs/img/usage.jpg)
-
-Usage: tokens of every CLI from their local logs, with the API value.
-
-![Setup](docs/img/setup.jpg)
-
-Setup: install agents and sign in with a click, and pick one of five styles.
+A deeper graph of functions and calls comes from the open-source [Graphify](https://github.com/Graphify-Labs/graphify), built locally.
 
 ## Privacy
 
